@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: aquamarine;
+}
+.container{
+  max-width: 500px;
+  width: 380px;
+  background: linear-gradient(135deg, #a8edea,#fed6e3);
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  margin: auto;
+}
+.container h3{
+  text-align: center;
+  margin: 8px 0;
+  color: rgb(29, 131, 97);
+}
+.container hr{
+  margin-bottom: 10px;
+  color: #ccc;
+}
+.info{
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+.info p strong{
+  font-size: 16px;
+  color: rgb(5, 100, 68);
+}
+.info p span{
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #333;
+}
+.timer{
+  color: #ff5722;
+  margin-left: 10px;
+}
+.box-container{
+  text-align: center;
+}
+.box-container input{
+  padding: 10px;
+  font-size: 15px;
+  width: 300px;
+  border: 1px solid #a8edea;
+  outline: none;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+input::placeholder{
+  color: rgb(13, 72, 52);
+}
+.btn{
+  display: flex;
+  justify-content: center;
+  gap: 78px;
+}
+.btn button{
+  padding: 8px 20px;
+  margin-bottom: 20px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: rgb(9, 161, 110);
+  border-radius: 4px;
+  color: #ffffff;
+}
+.result{
+  font-weight: 600;
+  margin-bottom: 10px;
+}

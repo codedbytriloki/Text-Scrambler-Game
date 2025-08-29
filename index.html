@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Scrambler Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h3>Text Scrambler Game</h3>
+    <hr>
+    <div class="box-container">
+      <div class="info">
+        <p><Strong>Scrambled Word : </Strong><span id="scrambled-word">loading ...</span></p>
+        <div class="timer" id="timer">30s</div>
+      </div>
+      <input type="text" placeholder="Type the original word" id="user-input">
+      <div class="btn">
+        <button id="submit-btn">Sumbit Word</button>
+        <button id="next-word">Next Word</button>
+      </div>
+      <p class="result" id="result-msg"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
